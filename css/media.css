@@ -1,0 +1,62 @@
+/*========== Navbar ==========*/
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background-color: white;
+    text-align: center;
+    padding: 20px 0;
+  }
+  .navbar-nav {
+    width: 100%;
+    align-items: center;
+    flex-direction: column; 
+  }
+  .navbar-nav .nav-item {
+    margin: 10px 0;
+  }
+  .navbar-nav .nav-link {
+    color: black !important;
+    font-weight: 400;
+    font-size: 18px;
+    position: relative;
+  }
+  .navbar-nav .nav-link::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 1;
+    height: 2px;
+    width: 0%;
+    background-color: black;
+    transition: width 0.3s ease;
+  }
+  .navbar-nav .nav-link:hover::before {
+    width: 70%;
+  }
+}
+/*========== Home ==========*/
+@media (max-width: 768px) {
+    .caption-hello {
+        font-size: 32px; 
+    }
+    .caption-title {
+        font-size: 30px;
+    }
+    .caption-title span {
+        font-size: 36px;
+        margin-left: 5px;
+    }
+    .social-icon a {
+        width: 28px;
+        height: 28px;
+    }
+    .social-icon a i {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 575.98px) {
+  .carousel-caption p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}

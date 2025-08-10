@@ -1,0 +1,550 @@
+/*==========general-style==========*/
+body{
+font-family: "Poppins", sans-serif;
+}
+h1,h2,h3,h4,h5,h6{
+font-family: "Montserrat", sans-serif;
+}
+.center-content{
+display: flex;
+justify-content: center;
+align-items:center;
+}
+.max-w-500{            
+width: 31.25rem;
+}
+.cursor-pointer{
+cursor: pointer;
+}
+i{
+  width: 30px;
+  height: 30px;
+}
+.pt-60{
+padding-top: 60px;
+}
+.pb-60{
+    padding-bottom: 60px;
+}
+.mb-60{
+    margin-bottom: 60px;
+}
+.mb-80{
+ margin-bottom: 80px; 
+}
+.padding-sec{
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+/*========== Navbar ==========*/
+.navbar{
+padding: 20px 0 30px 0;
+}
+.navbar ul li{
+    position: relative;
+}
+.navbar ul {
+  position: relative;
+}
+.navbar ul li a {
+  position: relative; 
+  padding: 1px 10px;
+  color: white;
+}
+.navbar ul li a::before {
+  content: "";
+  position: absolute;
+  left: 1;
+  bottom:0; 
+  height: 2px;
+  width: 0%;
+  background-color:#fff;
+  transition: width 0.5s ease;
+}
+.navbar ul .active{
+color: #fff;
+}
+.navbar ul li a.active::before {
+  width: 70%;
+}
+/*========== Home ==========*/
+#Home {
+    background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),url(../images/bg-home.jpg);
+    background-position: center ;
+    background-size: cover;
+}
+.caption-hello {
+  font-weight: 800;
+  font-size: 50px;
+}
+.caption-title {
+  font-size: 50px;
+  font-weight:200;
+  span {
+  font-weight: 400;
+ font-size: 58px;
+ margin-left: 10px;
+}
+}
+.typing-text::after {
+  content: " ";
+  animation: typing 7s infinite ;
+  white-space: nowrap;
+  -webkit-animation: typing 7s infinite ;
+} 
+ @keyframes typing{
+ 0%{ content: "L | " ;}
+ 2%{content: " La |" ;}
+ 4%{ content: " Lar | " ; }
+ 6%{content: " Larr |" ;}
+8%{ content: " Larry |" ;}
+10%{content: " Larry  |" ; }
+12%{content: "Larry D |" ; }
+14%{ content: " Larry Da |" ;}
+16%{ content: " Larry Dan |" ;}
+18%{ content: " Larry Dani |" ;}
+20%{ content: "Larry Danie |" ;}
+22%{ content: " Larry Daniel |";}
+24%{content: " Larry Daniels |" ;}
+26%{content: " Larry Daniel |" ;}
+28%{content: " Larry Danie |" ; }
+30%{content: " Larry Dani |" ;}
+32%{ content: " Larry Dan |" ;}
+34%{ content: " Larry Da |" ;}
+36%{content: " Larry D |" ; }
+38%{ content: " Larry  |" ; }   
+40%{ content: " Larry |" ;}
+42%{content: " Larr |" ; }
+44%{content: " Lar  |" ;}
+46%{content: " La |" ;}
+48%{content: " L |" ;}
+50%{content: "  |" ;}
+52%{content: " D |" ; }
+54%{content: " De |" ;}
+56%{content: " Dev |" ;}
+58%{ content: " Deve |" ;}
+ 60%{content: " Devel |" ; }
+62%{content: " Develo |" ;}
+64%{content: " Develop |" ; }
+ 66%{content: " Develope |" ;}
+68%{content: " Developer |" ;}
+70%{content: " Develope |" ;}
+72%{content: " Develop |" ;}
+74%{content: " Develo |" ;}
+76%{ content: " Devel |" ;}
+78%{ content: " Deve |" ;}  
+80%{content: " Dev |" ;}
+82%{content: " De |" ;}
+84%{content: " D |" ;}
+85%{content: "  |" ;}
+86%{content: " D |" ;}
+87%{content: " De |"}
+88%{content: " Des |" ; }
+89%{content: " Desi |" ;}
+90%{content: " Desig |" ;}
+91%{content: " Design |" ;}
+92%{ content: " Designe |" ;}    
+92%{content: " Designer |" ;}
+93%{ content: " Designe |" ;}
+94%{content: " Design |" ; }
+95%{content: " Desig |" ; }
+96%{content: " Desi  |" ;}
+97%{ content: " Des  |" ;}
+98%{ content: " De |" ;}
+99%{content: " D |" ; }
+100%{ content: "  |" ;}
+}   
+.social-icon {
+  a {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.2);
+    margin-top: 18px;
+    position: relative;
+    i {
+      color: white;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      font-size: 15px;
+    }
+  }
+}
+
+
+/*==========About-Section==========*/
+/* about-image */
+.hero .about-img {
+  padding: 0 0 0 30px;
+  position: relative;
+  width: 85%;
+}
+.hero .about-img:after {
+  content: "";
+  width: 80%;
+  height: 80%;
+  position: absolute;
+  left: 0px;
+  bottom: -30px;
+  background-image: url(../images/dots.png);
+  z-index: -1;
+}
+/* content */
+.content h3{
+color: #343434;
+font-weight: 800;
+font-size: 30px;
+}
+.hero .content .sub-title  {
+display: inline-block; 
+color:#999;
+letter-spacing:2px;
+margin-bottom: 20px;
+}
+/* bars */
+.skills .item {
+ margin: 30px 0;
+}
+.skills-progress {
+  width: 100%;
+  height: 25px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+.skills-progress .bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 0 10px;
+  background-color: #1c1c1c;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1;
+  border-radius: 5px;
+}
+.bar-95 { width: 95%; }
+.bar-90 { width: 90%; }
+.bar-80 { width: 80%; }
+.bar .label {
+  font-weight: 500;
+}
+.bar .percent {
+font-size: 12px;
+}
+.btn1 {
+  background-color:#1C1C1C;
+  color: white;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  font-size: 13px;
+}
+.btn1:hover {
+  background-color: white; 
+  color: #1C1C1C; 
+  border: 1px solid #1C1C1C;
+}
+.btn2 {
+  background-color: transparent;
+  color: #1C1C1C;
+  border: 1px solid #1C1C1C;
+  transition: background-color 0.5s ease, color 0.5s ease;
+  font-size: 13px;
+}
+.btn2:hover {
+  background-color: #1C1C1C;
+  color: white;
+}
+.btn-container {
+  gap: 5px; 
+}
+/*==========Services-Section==========*/
+.services{
+  background-color: #F7F7F7;
+}
+.section-heading h3 {
+color: #343434;;
+font-weight: 900;
+font-size: 40px;
+position: relative;
+display: inline-block;
+z-index: 2;
+}
+.section-heading h3::after {
+content: "";
+width: 100%;
+height: 30px;
+background-image: url(../images/dots.png);
+position: absolute;
+bottom: -10px;
+left: 0;
+z-index: -1;
+}
+/* items of Services-Section  */
+.item h6{
+ color: #343434;
+}
+.services .item {
+  padding: 50px 20px;
+  background: #fff;
+  -webkit-box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  border-radius: 5px;
+}
+.services .item:hover .icon {
+  background: #1c1c1c;
+  color: #eee;
+}
+.services .item .icon {
+  margin-bottom: 20px;
+  width: 70px;
+  height: 70px;
+  background: #f4f4f4;
+  border-radius: 50%;
+  -webkit-transition: all 0.5s;
+  transition: all 0.5s;
+}
+.services .item h6 {
+  margin-bottom: 15px;
+  font-weight: 800;
+  font-size: 18px;
+}
+.services .item p {
+  word-spacing: 2px;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+.services .item .icon i {
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/*==========Portfolio-Section==========*/
+.nav-pills .nav-link{
+    color: #000;
+    position: relative;
+}
+.nav-pills .nav-link::after{
+    content: "";
+    position: absolute;
+    background-color: #000;
+    bottom:0;
+    left: 20%;
+    height: 2px;
+    width: 0px;
+    transition: all .5s;
+}
+.nav-pills .nav-link.active{
+    color: #000;
+    background-color: transparent;
+}
+.nav-pills .nav-link.active::after{
+    width: 60%;
+}
+.image .caption{
+    background-color: #fff;
+    width: 98%;
+    height: 98%;
+    top: 5%;
+    left: 1%;
+    transition: all .5s;
+    position: absolute;
+    opacity: 0;
+}
+.image:hover .caption{
+    top: 1%;
+    opacity: 1;
+}
+.image ul li{
+    background-color: #000;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    font-size: 14px;
+}
+.image ul li:hover{
+    background-color: #fff;
+    color: #000 !important;
+    cursor: pointer;
+}
+.layer .icons{
+    left: 50%;
+    top: 62%;
+    opacity: 0;
+    transition: all .6s;
+   
+}
+.image:hover .layer .icons{
+    top: 56%;
+    opacity: 1;
+}
+.layer h5{
+    left: 50%;
+    top: 40%;
+    font-size: 12px;
+    letter-spacing: 2px;
+    opacity: 0;
+    transition: all .6s;
+    
+}
+.image:hover .layer h5{
+    top: 42%;
+    opacity: 1;
+}
+/*==========Testimonials-Section==========*/
+#Clients{
+  background-color: #F7F7F7;
+}
+.slider-img{
+ width: 100px;
+ padding: 3px;
+ border-radius: 50%;
+}
+.carousel-caption p{
+    font-size: 15px;
+    word-spacing: 2px;
+    line-height: 1.6;
+}
+.carousel-caption span{
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color:#869791;
+}
+.carousel-indicators [data-bs-target].active {
+    background-color: #869791;
+}
+.carousel-indicators [data-bs-target]:hover {
+    background-color: #869791;
+    opacity: 1;
+}
+.carousel-indicators {
+  gap: 6px;
+}
+
+/*==========Clients-numbers-Section==========*/
+.numbers .icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+.numbers h3 {
+  margin-bottom: 15px;
+}
+.numbers p {
+  margin-bottom: 30px;
+}
+/*====================Ourteam-Section====================*/
+#Team .team-cards .team:hover img{
+ transform: scale(1.2);
+}
+#Team img{
+  transition: all .5s;
+
+}
+#Team .team-cards .team .team-layer{
+    background-color: #fff;
+    width: 98%;
+    height: 98%;
+    top: 1%;
+    left: 1%;
+    transition: all .5s;
+    position: absolute;
+    opacity: 0;
+    transform: scale(0.7);
+}
+#Team .team-cards .card:hover .team-layer{
+    transform: rotatey(180deg);
+    opacity: 1;
+    cursor: pointer;
+}
+#Team .team-cards .team-icons ul li{
+    background-color: #000;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #000;
+    color: #fff;
+    font-size: 20px;
+    opacity: 0;
+    transform: scale(0.7);
+    transition: transform,opacity,background-color,color .5s,.5s,.1s,.1s;
+}
+#Team .team-cards .card:hover .team-icons ul li{
+    transform: rotateY(180deg);
+    opacity: 1;
+}
+#Team .team-cards .card .team-icons ul li:hover{
+    background-color: #fff;
+    color: #000;
+}
+#Team .team-cards .card-body{
+    background-color: #5b5b5b;
+}
+#Team .team-cards .team-icons{
+    top: 50%;
+    left: 50%;
+}
+/*====================contact-Section====================*/
+#Contact .contact-icons .iconacon .iconcircle{
+    width: 60px;
+    height: 60px;
+    background-color: #f4f4f4;
+    border-radius: 50%;
+}
+.contact-icons p{
+    font-size: 15px;
+}
+.iconcircle{
+    transition: background-color,color .4s,.4s;
+}
+.iconacon:hover .iconcircle{
+    background-color: #000 !important;
+    color: #fff !important;
+}
+.form form textarea{
+  height: 150px;
+  background-color: #f4f4f4;
+  font-size: 14px;
+  border: none;
+}
+input{
+    font-size: 14px;
+    border: none;
+    background-color: #F4F4F4;
+}
+input:focus,
+.form form textarea:focus{
+    outline: none;
+}
+.subbtn{
+    padding: 8px 40px;
+    border: 1px solid #000;
+    transition: background-color,color .4s,.4s;
+    font-size: 13px;
+    background-color:#1C1C1C;
+}
+.subbtn:hover{
+    background-color: #fff !important;
+    color: #000 !important;
+}
+/*====================footer====================*/
+footer{
+    background-color: #1C1C1C;
+}
+footer p{
+    font-size: 13px;
+}
+/* eeeeeeeeeeeeeeeeeeeennnnnnnnndddddddddddd */
